@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand name: not translated. -->
+    <string name="app_name" translatable="false">Pie Touch</string>
+
+    <string name="service_description">Edge pie menu on the right side of the screen: recent apps, home and back.</string>
+    <string name="intro">Touch the right edge (upper part of the screen) and hold. Slide onto a slice and release. Slices from top: recent apps, home, back.</string>
+    <string name="status_on">Service: running</string>
+    <string name="status_off">Service: off. Enable \"Pie Touch\" in accessibility settings.</string>
+    <string name="open_settings">Open accessibility settings</string>
+    <string name="battery_hint">If the service stops after a reboot, remove the battery restriction for Pie Touch.</string>
+    <string name="open_battery">Open battery settings</string>
+</resources>

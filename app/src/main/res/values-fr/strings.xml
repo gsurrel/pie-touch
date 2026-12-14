@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Menu circulaire sur le bord droit de l\'écran : applications récentes, accueil et retour.</string>
+    <string name="intro">Touchez le bord droit (partie supérieure de l\'écran) sans lever le doigt. Glissez sur une part, puis relâchez. Parts de haut en bas : applications récentes, accueil, retour.</string>
+    <string name="status_on">Service : actif</string>
+    <string name="status_off">Service : inactif. Activez \"Pie Touch\" dans les réglages d\'accessibilité.</string>
+    <string name="open_settings">Ouvrir les réglages d\'accessibilité</string>
+    <string name="battery_hint">Si le service s\'arrête après un redémarrage, retirez la restriction de batterie de Pie Touch.</string>
+    <string name="open_battery">Ouvrir les réglages de batterie</string>
+</resources>
